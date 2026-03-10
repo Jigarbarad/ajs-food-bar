@@ -47,15 +47,6 @@ npm start         # Starts on http://localhost:3000
 
 ---
 
-## 🔑 Default Admin Login
-
-```
-Email:    admin@ajsfoodbar.com
-Password: admin123
-```
-> Change this immediately in production!
-
----
 
 ## 📁 Project Structure
 
